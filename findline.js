@@ -1,0 +1,1 @@
+const fs = require('fs'); const lines = fs.readFileSync('c:/Users/Admin/Downloads/tzx_pool.vercel.app/tzx-pool.vercel.app/assets/index-Dgmz7Fvm.js', 'utf8').split('\n'); lines.forEach((line, i) => { if (line.includes('login:async e=>(await xt.post(')) console.log('Line: ' + (i + 1)); });
